@@ -1,6 +1,5 @@
 import random
 
-# Dicionário de intenções e exemplos
 intencoes = {
     "recomendacao_filme": [
         "me recomenda um filme", "indica um filme", "quero assistir algo",
@@ -11,7 +10,6 @@ intencoes = {
     ]
 }
 
-# Função para identificar intenção
 def identificar_intencao(mensagem):
     mensagem = mensagem.lower()
     for nome_intencao, exemplos in intencoes.items():
@@ -20,7 +18,6 @@ def identificar_intencao(mensagem):
                 return nome_intencao
     return "desconhecida"
 
-# Funções principais do bot
 def iniciar_bot():
     print("🤖 Olá! Sou a indicadora de filmes. O que você está procurando hoje?")
 
@@ -75,3 +72,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
